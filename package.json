@@ -1,0 +1,13 @@
+{
+  "name": "custom-token-issuer",
+  "version": "0.1.0-incomplete",
+  "description": "Classic Stellar custom asset issuer & trustline script",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0"
+  }
+}
